@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi there, I'm Your Name 👋
 
-<!--
-**karthick-senthilvelmurugan/karthick-senthilvelmurugan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- Project Engineer at Wipro.
+- B.E. Computer Science and Engineering graduate.
+- Focused on Python Backend Development.
+- Interested in building scalable and reliable APIs.
+- Currently learning production-grade backend engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Programming: Python, SQL
+- Backend: FastAPI, REST APIs
+- Validation: Pydantic
+- Database: PostgreSQL
+- Version Control: Git and GitHub
+
+## Currently Learning
+
+- Advanced Python
+- Async Programming
+- SQLAlchemy
+- Redis
+- Docker
+- Backend System Design
+- API Testing
+
+## Upcoming Projects
+
+- Task Management API
+- Ticket Management API
+- Authentication Service
+- E-commerce Backend
+- DocuMind AI
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/karthick-senthilvelmurugan
+
+---
+
+Building reliable software, one commit at a time.
